@@ -1,0 +1,89 @@
+body{
+    margin:0;
+    padding:0;
+}
+.signup-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    color: white;
+  background-image: url("https://w0.peakpx.com/wallpaper/488/112/HD-wallpaper-the-batman-red-theme-dope.jpg");
+ background-repeat: no-repeat;
+ background-size: cover;
+ object-fit: contain;
+ background-attachment: fixed;
+}
+
+
+.signup{
+  
+    margin: 50px 50px 50px 50px;
+    padding: 50px;
+    height: 400px;
+    width:400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     color: white;
+background-color: rgba(9, 9, 9, 0.2);
+border-radius: 25px;
+
+}
+.data{
+   display: flex;
+   flex-direction: column;
+   padding:10px;
+   justify-content: center;
+   align-items: center;
+    color: white;
+   background-color: rgba(9, 9, 9, 0.2);
+    gap:10px;
+}
+.data input{
+border:2px solid black;
+border-radius: 10px;
+height:25px;
+ background-color: rgba(94, 86, 86, 0.2);
+
+}
+.bu{
+border:2px solid black;
+border-radius: 10px;
+height:25px;
+background-color: rgba(255, 255, 255, 0.2);
+}
+.logo-head-cont{
+    background-color: black;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius: 30px;
+   box-shadow: 0px 0px 100px 0px;
+    
+  
+}
+.head{
+    display: flex;
+    align-items: center;
+}
+.head-items{
+  
+    background-color: black;
+    color:white;
+    display: flex;
+    gap:25px;
+}
+.head-items li{
+    list-style: none;
+    font-size: 20px;
+
+}
+.logo-image{
+    align-items:center;
+    height:100px;
+    width: 100px;
+    object-fit: contain;
+}

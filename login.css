@@ -1,0 +1,41 @@
+.body{
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+background-image: url("https://img1.wallspic.com/previews/3/6/6/0/8/180663/180663-batman-catwoman-joker-dc_comics-550x310.jpg");
+background-repeat: no-repeat;
+ background-size: cover;
+ object-fit: contain;
+ background-attachment: fixed;
+ color: white;
+}
+.login{
+    color: white;
+border:2px solid black;
+height:200px;
+width:200px;
+padding:100px;
+border-radius: 50px;
+display: flex;
+flex-direction: column;
+gap:25px;
+justify-content: center;
+align-items: center;
+background-color:rgb(238, 5, 5,0.2);
+box-shadow:10px 20px 100px rgb(186, 7, 7)
+}
+
+.login input{
+    border:2px solid black;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.bt{
+    border:2px solid black;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.2);
+     
+}
+
